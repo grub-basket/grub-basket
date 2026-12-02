@@ -3,7 +3,7 @@
 I have Claude Code use LLM models Opus and Fable to build plugins for [Obsidian](https://obsidian.md) — mostly for capturing things fast
 and for editing a lot of notes at once.
 
-### Newest projects
+## Newest projects
 
 <a href="https://github.com/grub-basket/Shared-Drive-Refresh"><img width="215" alt="Shared Drive Refresh" src="https://img.shields.io/badge/Shared%20Drive%20Refresh-Network%20vaults-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Trynalist"><img width="215" alt="Trynalist" src="https://img.shields.io/badge/Trynalist-A%20Dynalist--style%20outliner-4c6ef5?style=for-the-badge"></a>
@@ -26,9 +26,9 @@ it merges the edits where it can, instead of leaving you a conflict file to sort
 history of every save, recovers notes that a sync glitch wiped blank, and splits files too
 big for Obsidian Sync into pieces it will carry.
 
-### Plugins I had Claude work on
+## Plugins I had Claude work on
 
-#### In the community store
+### In the community store
 
 Install these from Obsidian itself — **Settings → Community plugins → Browse**.
 
@@ -72,7 +72,7 @@ scroll inside the image to uncover them a group at a time, instead of duplicatin
 per label the way you'd have to in PowerPoint. There's also a quiz mode that pulls cropped
 fragments from a whole folder and asks you to identify them out of context.
 
-#### Beta — BRAT only, for now
+### Beta — BRAT only, for now
 
 Not in the store yet. Install with
 [BRAT](https://github.com/TfTHacker/obsidian42-brat): *Add beta plugin*, then paste the
@@ -117,7 +117,7 @@ pieces Sync will carry, then rebuilds them byte-for-byte on your other devices. 
 overwritten without a copy, so a problem can be fixed later rather than caught in the
 moment. *Beta software, desktop only — via BRAT.*
 
-### Retired
+## Retired
 
 **[Stashpad Classic](https://github.com/grub-basket/SP-Classic)** — a stable-Obsidian fork
 from when mainline Stashpad accidentally shipped against insider-only APIs. Those APIs are
@@ -129,14 +129,12 @@ importer in Bases Toolbox, though the
 [hosted version](https://grub-basket.github.io/CSV-to-Obsidian-Properties-for-Bases/) still
 works.
 
----
-
-### Contributions to other people's projects
+## Contributions to other people's projects
 
 Everything in this section belongs to someone else: plugins I keep a patched fork of, and
 fixes sent back to the original projects.
 
-#### Patched forks of Obsidian plugins
+### Patched forks of Obsidian plugins
 
 Some of it is offered back upstream, some of it ships as a fork because upstream has gone
 quiet.
@@ -171,14 +169,14 @@ installer, which nearly everything above is distributed through. Fixes go upstre
 against its `beta` branch, among them a path-traversal guard on install and a settings
 tab that registers in time for the Options button. *8 merged, 2 waiting.*
 
-#### Fixes sent upstream
+### Fixes sent upstream
 
 Bug fixes and small features sent back to the original projects, grouped by kind. The
 note at the end of each one says where it stands: merged, or still waiting for the
 maintainer. [The full list is on
 GitHub](https://github.com/search?q=is%3Apr+author%3Agrub-basket+-user%3Agrub-basket&type=pullrequests).
 
-##### Obsidian plugins
+#### Obsidian plugins
 
 **[Folder Bridge](https://github.com/tescolopio/Obsidian_FolderBridge)** — Timmothy
 Escolopio's plugin for mounting outside folders into a vault, and the one Folder Bridge
@@ -195,7 +193,7 @@ built-in Kanban. *Merged.*
 
 The BRAT and Edit History fixes are listed with the forks above.
 
-##### Desktop apps
+#### Desktop apps
 
 **[jorio](https://github.com/jorio)'s projects** — his Git UI and the retro-Mac libraries
 and tools behind his ports of the old Pangea games:
@@ -242,7 +240,7 @@ Windows. A fix for its Everything integration overwriting the clipboard. *Waitin
 **[espanso](https://github.com/espanso/espanso)** — the open-source text expander. Light
 tray icons on Windows when the taskbar is light. *Waiting.*
 
-##### Browser extensions
+#### Browser extensions
 
 **[Quick Tabs](https://github.com/babyman/quick-tabs-chrome-extension)** — a keyboard
 tab switcher for Chrome. Fixes for tooltip escaping, the popup closing on blur, regex
@@ -253,7 +251,7 @@ commands; and an option to group the list by window. *6 waiting.*
 Fixes for exports that got cut short, CSV quoting, `file://` links, and settings that
 didn't stay saved; tab groups kept on export; and a lighter, refreshed popup. *5 waiting.*
 
-##### Web services and Telegram bots
+#### Web services and Telegram bots
 
 **[Blot](https://github.com/blotcms/blot)** — turns a folder into a website. Security
 and correctness fixes: imported images, PDFs and audio now download through its
