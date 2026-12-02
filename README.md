@@ -5,8 +5,17 @@ and for editing a lot of notes at once.
 
 ### Newest projects
 
+<a href="https://github.com/grub-basket/Shared-Drive-Refresh"><img width="215" alt="Shared Drive Refresh" src="https://img.shields.io/badge/Shared%20Drive%20Refresh-Live%20network%20vaults-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Trynalist"><img width="215" alt="Trynalist" src="https://img.shields.io/badge/Trynalist-A%20Dynalist--style%20outliner-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Sync-Sentinel"><img width="215" alt="Sync Sentinel" src="https://img.shields.io/badge/Sync%20Sentinel-Safer%20syncing-4c6ef5?style=for-the-badge"></a>
+
+**Shared Drive Refresh** — for a vault that lives on a shared network drive. Since
+Obsidian's 1.15 update, notes that coworkers add, change or delete from other computers
+can stay invisible until you reload, so Bases views and note lists go stale. This checks
+the drive on a timer and tells Obsidian to re-read only what changed, so every view updates
+by itself. It never writes to the drive, and it copes with drives that drop out or won't
+let it into some folders. Built for a finance team sharing one vault on a mapped drive;
+being submitted to the community store.
 
 **Trynalist** — now in the community store. Import your Dynalist OPML or JSON and keep
 working the way you did, same keyboard chords and four views over the same outline, except
@@ -73,6 +82,20 @@ repo link.
 same note and flip between them with a tab strip above the editor. Rewrite a paragraph
 three ways, branch an outline, or keep a safe copy before you gut something. Each draft
 is an ordinary Markdown note. *Beta software — via BRAT for now, expect rough edges.*
+
+**[Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh)** — shows
+the notes coworkers add, change or delete on a shared network drive without restarting
+Obsidian. It lists the vault's folders on a timer (the whole vault, only recently active
+folders, or folders you pick), compares them with what Obsidian already knows, and asks
+Obsidian to re-read only the differences. Nothing is dropped unless the drive is reachable
+and the file is confirmed gone, and it never writes to the drive. Pairs with Stashpad, which
+then never mistakes a coworker's edit for yours. Desktop only; heading for the community
+store, via BRAT until then.
+
+**[Tab Focus History](https://github.com/grub-basket/tab-focus-history)** — when you close
+a tab, Obsidian jumps to the tab on the right. This sends you back to the one you were on
+before it instead, falling back to the tab on the left. It works for tabs opened by any
+plugin. *Via BRAT.*
 
 **[Folder Bridge Local](https://github.com/grub-basket/Folder-Bridge-Local)** — brings
 folders from your PC, a mapped drive or a Windows network share into a small vault, so you
