@@ -136,6 +136,7 @@ first.*
 per-note version history. Branches here fix a save race that could drop edits, harden the
 reader against corrupt `.edtz` archives, stop a spurious Node stream notice on mobile,
 correct apostrophe escaping, and fix the status bar going stale when you switch tabs.
+*Sent upstream: 1 merged, 4 waiting.*
 
 **[Zotero Integration](https://github.com/grub-basket/obsidian-zotero-integration)** —
 the citation, bibliography and PDF-annotation importer, now community-maintained. Branches
@@ -144,29 +145,107 @@ settings cleanup, with integration tests behind them.
 
 **[BRAT](https://github.com/grub-basket/obsidian42-brat)** — TfTHacker's beta-plugin
 installer, which nearly everything above is distributed through. Fixes go upstream as PRs
-against its `beta` branch.
+against its `beta` branch, among them a path-traversal guard on install and a settings
+tab that registers in time for the Options button. *8 merged, 2 waiting.*
 
 #### Fixes sent upstream
 
-Bug fixes for [jorio](https://github.com/jorio)'s projects — his Git UI and
-the retro-Mac libraries and tools behind his ports of the old Pangea games. So far:
+Bug fixes and small features sent back to the original projects, grouped by kind. The
+note at the end of each one says where it stands: merged, or still waiting for the
+maintainer. [The full list is on
+GitHub](https://github.com/search?q=is%3Apr+author%3Agrub-basket+-user%3Agrub-basket&type=pullrequests).
+
+##### Obsidian plugins
+
+**[Folder Bridge](https://github.com/tescolopio/Obsidian_FolderBridge)** — Timmothy
+Escolopio's plugin for mounting outside folders into a vault, and the one Folder Bridge
+Local is trimmed from. Requests can no longer climb out of a mount with `..`, an append
+never overwrites a file it failed to read first, WebDAV loads lazily so the plugin starts
+on mobile, and SFTP connects again. Safer saves on local and network drives followed:
+notes in older Windows encodings read correctly, a safety copy is kept while a file is
+overwritten, and a colleague's change is caught before it gets saved over. *5 merged;
+5 more the maintainer folded into a rework of their own.*
+
+**[Base Board](https://github.com/mderazon/obsidian-base-board)** — a Kanban view for
+Bases. It now registers under its own view type, so it no longer clashes with the
+built-in Kanban. *Merged.*
+
+The BRAT and Edit History fixes are listed with the forks above.
+
+##### Desktop apps
+
+**[jorio](https://github.com/jorio)'s projects** — his Git UI and the retro-Mac libraries
+and tools behind his ports of the old Pangea games:
 [GitFourchette](https://github.com/jorio/gitfourchette),
 [Pomme](https://github.com/jorio/Pomme),
 [rsrcdump](https://github.com/jorio/rsrcdump),
 [OldMacArchiver](https://github.com/jorio/OldMacArchiver),
 [PROBE](https://github.com/jorio/PROBE), and [his profile
-README](https://github.com/jorio/jorio) — which is what this page is modelled on.
+README](https://github.com/jorio/jorio), which is what this page is modelled on.
+*3 merged into GitFourchette, 9 waiting.*
 
-[Retrace](https://github.com/haseab/retrace), an open-source Rewind-style screen-history
-app for macOS, has a run of seven: the SQLCipher key no longer gets destroyed on a
-transient Keychain error (it fails closed rather than quietly falling back to plaintext),
-search works with encryption on, the key is redacted from error text, and redaction
-masking fails closed instead of persisting an unmasked frame — plus a JPEG encoding path
-that skips a TIFF round-trip.
+**[rgdevment](https://github.com/rgdevment)'s apps** for Windows and macOS. In
+[LinkUnbound](https://github.com/rgdevment/LinkUnbound), the browser picker: one rule can
+send every document of a type to one browser (with .avif, PDF and WebP opening as
+documents), it recognises Windows 11's newer default-app setting, each browser profile
+can be hidden on its own, and a document also offers the apps Windows recommends for it.
+In [CoPanda](https://github.com/rgdevment/CopyPaste) (formerly CopyPaste), the clipboard
+manager: the history folder can move somewhere you choose, and back. In
+[Tisty](https://github.com/rgdevment/Tisty), notes shared with your AI agent: a file
+pasted on a task's page is attached, as it already was on a document's. *9 merged.*
 
-Also [Blot](https://github.com/davidmerfield/blot), the folder-into-a-website publishing
-platform, where [a batch of small correctness
-fixes](https://github.com/davidmerfield/blot/pull/1616) was merged.
+**[Sill](https://github.com/Saffsanity/sill)** — any Mac window, live on an iPhone or
+iPad. Shift+Return and Shift+Tab now reach the Mac from an iPad keyboard. Waiting: Left
+Option working as Command, new windows going first in the bar, the stream following a
+window the app opens, an app drawer that opens ready to search, and a new app icon.
+*1 merged, 5 waiting.*
+
+**[LightTouchMac](https://github.com/samhenrigold/LightTouchMac)** — runs classic iPhone,
+iPod touch and iPad apps (iOS 1–7) on a Mac. Fixes for a crash when a firmware download
+fails, Quick Look mixing up files whose names differ only in case, and a build script
+that looped forever when a package was missing. *3 merged.*
+
+**[Retrace](https://github.com/haseab/retrace)** — an open-source Rewind-style
+screen-history app for macOS. Fixes to how it guards its encrypted database: the
+SQLCipher key no longer gets destroyed on a transient Keychain error (it fails closed
+rather than quietly falling back to plaintext), search works with encryption on, the key
+is redacted from error text, and redaction masking fails closed instead of persisting an
+unmasked frame. Plus a JPEG encoding path that skips a TIFF round-trip. *2 merged; the
+maintainer folded most of the encryption fixes into their own rewrite of that code.*
+
+**[QuickLook](https://github.com/QL-Win/QuickLook)** — macOS-style Quick Look for
+Windows. A fix for its Everything integration overwriting the clipboard. *Waiting.*
+
+**[espanso](https://github.com/espanso/espanso)** — the open-source text expander. Light
+tray icons on Windows when the taskbar is light. *Waiting.*
+
+##### Browser extensions
+
+**[Quick Tabs](https://github.com/babyman/quick-tabs-chrome-extension)** — a keyboard
+tab switcher for Chrome. Fixes for tooltip escaping, the popup closing on blur, regex
+errors and background crashes; an updated jQuery; dark mode; `/new` and `/dupes`
+commands; and an option to group the list by window. *6 waiting.*
+
+**[Tab Snap](https://github.com/tdj28/tab-snap)** — exports and archives your open tabs.
+Fixes for exports that got cut short, CSV quoting, `file://` links, and settings that
+didn't stay saved; tab groups kept on export; and a lighter, refreshed popup. *5 waiting.*
+
+##### Web services and Telegram bots
+
+**[Blot](https://github.com/blotcms/blot)** — turns a folder into a website. Security
+and correctness fixes: imported images, PDFs and audio now download through its
+"airlock" proxy (closing a known SSRF gap), payment webhooks can verify signatures,
+account updates and one-time tokens are atomic, synced file trees are validated, and
+iCloud sync fails closed instead of silently unpublishing posts. *12 merged.*
+
+**[Med Reminder Bot](https://github.com/GreyWolfDev/medreminderbot)** — a Telegram bot
+that reminds you to take your medication. Checks on time zones and list paging, handling
+for Telegram rate limits and blocked users, a polling loop that survives a failed pass,
+a clean shutdown, per-user limits, no more logging of named users' doses, and a `/forget`
+command that deletes all of a user's data. *15 waiting.*
+
+**[update-checker](https://github.com/lkd70/update-checker)** — a Play Store update
+checker for Telegram. A README fix adding the Play Store link. *Merged.*
 
 ---
 
