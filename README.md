@@ -94,10 +94,29 @@ pieces Sync will carry, then rebuilds them byte-for-byte on your other devices. 
 overwritten without a copy, so a problem can be fixed later rather than caught in the
 moment. *Beta software, desktop only — via BRAT.*
 
-### Community forks
+### Retired
 
-Other people's plugins, patched. Some of it is offered back upstream, some of it ships
-as a fork because upstream has gone quiet.
+**[Stashpad Classic](https://github.com/grub-basket/SP-Classic)** — a stable-Obsidian fork
+from when mainline Stashpad accidentally shipped against insider-only APIs. Those APIs are
+public now, so Classic is frozen; use Stashpad.
+
+**[CSV to Obsidian Properties](https://github.com/grub-basket/CSV-to-Obsidian-Properties-for-Bases)** —
+a browser tool that turned CSVs into notes with frontmatter. Archived; it became the CSV
+importer in Bases Toolbox, though the
+[hosted version](https://grub-basket.github.io/CSV-to-Obsidian-Properties-for-Bases/) still
+works.
+
+---
+
+### Contributions to other people's projects
+
+Everything in this section belongs to someone else: plugins I keep a patched fork of, and
+fixes sent back to the original projects.
+
+#### Patched forks of Obsidian plugins
+
+Some of it is offered back upstream, some of it ships as a fork because upstream has gone
+quiet.
 
 **[Scroll Buttons](https://github.com/grub-basket/obsidian-scroll-buttons)** — top / page
 up / page down / bottom buttons and commands, originally built for e-ink devices where
@@ -127,21 +146,9 @@ settings cleanup, with integration tests behind them.
 installer, which nearly everything above is distributed through. Fixes go upstream as PRs
 against its `beta` branch.
 
-### Retired
+#### Fixes sent upstream
 
-**[Stashpad Classic](https://github.com/grub-basket/SP-Classic)** — a stable-Obsidian fork
-from when mainline Stashpad accidentally shipped against insider-only APIs. Those APIs are
-public now, so Classic is frozen; use Stashpad.
-
-**[CSV to Obsidian Properties](https://github.com/grub-basket/CSV-to-Obsidian-Properties-for-Bases)** —
-a browser tool that turned CSVs into notes with frontmatter. Archived; it became the CSV
-importer in Bases Toolbox, though the
-[hosted version](https://grub-basket.github.io/CSV-to-Obsidian-Properties-for-Bases/) still
-works.
-
-### Patches for other people's projects
-
-Bug fixes sent upstream to [jorio](https://github.com/jorio)'s projects — his Git UI and
+Bug fixes for [jorio](https://github.com/jorio)'s projects — his Git UI and
 the retro-Mac libraries and tools behind his ports of the old Pangea games. So far:
 [GitFourchette](https://github.com/jorio/gitfourchette),
 [Pomme](https://github.com/jorio/Pomme),
