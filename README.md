@@ -5,9 +5,9 @@ and for editing a lot of notes at once.
 
 ### Newest projects
 
-<a href="https://github.com/grub-basket/Shared-Drive-Refresh"><img width="215" alt="Shared Drive Refresh" src="https://img.shields.io/badge/Shared%20Drive%20Refresh-Live%20network%20vaults-4c6ef5?style=for-the-badge"></a>
+<a href="https://github.com/grub-basket/Shared-Drive-Refresh"><img width="215" alt="Shared Drive Refresh" src="https://img.shields.io/badge/Shared%20Drive%20Refresh-Network%20vaults-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Trynalist"><img width="215" alt="Trynalist" src="https://img.shields.io/badge/Trynalist-A%20Dynalist--style%20outliner-4c6ef5?style=for-the-badge"></a>
-<a href="https://github.com/grub-basket/Sync-Sentinel"><img width="215" alt="Sync Sentinel" src="https://img.shields.io/badge/Sync%20Sentinel-Safer%20syncing-4c6ef5?style=for-the-badge"></a>
+<a href="https://github.com/grub-basket/Sync-Sentinel"><img width="215" alt="Sync Sentinel" src="https://img.shields.io/badge/Sync%20Sentinel-Safe%20sync%20and%20backups-4c6ef5?style=for-the-badge"></a>
 
 **Shared Drive Refresh** — for a vault that lives on a shared network drive. Since
 Obsidian's 1.15 update, notes that coworkers add, change or delete from other computers
