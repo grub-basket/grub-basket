@@ -3,13 +3,23 @@
 I have Claude Code use LLM models Opus and Fable to build plugins for [Obsidian](https://obsidian.md) — mostly for capturing things fast
 and for editing a lot of notes at once.
 
+## Repos
+
+**Obsidian plugins:** [Stashpad](https://github.com/grub-basket/SP) · [Bases Toolbox](https://github.com/grub-basket/Bases-Toolbox) · [GridSense](https://github.com/grub-basket/GridSense) · [Trynalist](https://github.com/grub-basket/Trynalist) · [Starter Packs](https://github.com/grub-basket/starter-packs) · [Highlight Migrator](https://github.com/grub-basket/Highlight-Migrator) · [Slide and Reveal](https://github.com/grub-basket/SnR) · [Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh) · [Sync Sentinel](https://github.com/grub-basket/Sync-Sentinel) · [Draft Tabs](https://github.com/grub-basket/Draft-Tabs) · [Tab Focus History](https://github.com/grub-basket/tab-focus-history) · [Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter) · [Scroll Buttons](https://github.com/grub-basket/scroll-buttons)
+
+**Forks of Obsidian plugins:** [Folder Bridge Local](https://github.com/grub-basket/Folder-Bridge-Local) · [Creases](https://github.com/grub-basket/obsidian-creases) · [Edit History](https://github.com/grub-basket/obsidian-edit-history) · [Zotero Integration](https://github.com/grub-basket/obsidian-zotero-integration) · [BRAT](https://github.com/grub-basket/obsidian42-brat)
+
+**Other tools:** [Spam Sweep for HEY](https://github.com/grub-basket/hey-spam-sweep)
+
+[All repositories](https://github.com/grub-basket?tab=repositories)
+
 ## Newest projects
 
 <a href="https://github.com/grub-basket/Shared-Drive-Refresh"><img width="215" alt="Shared Drive Refresh" src="https://img.shields.io/badge/Shared%20Drive%20Refresh-Network%20vaults-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Trynalist"><img width="215" alt="Trynalist" src="https://img.shields.io/badge/Trynalist-A%20Dynalist--style%20outliner-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Sync-Sentinel"><img width="215" alt="Sync Sentinel" src="https://img.shields.io/badge/Sync%20Sentinel-Safe%20sync%20and%20backups-4c6ef5?style=for-the-badge"></a>
 
-**Shared Drive Refresh** — for a vault that lives on a shared network drive. Since
+**[Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh)** — for a vault that lives on a shared network drive. Since
 Obsidian's 1.15 update, notes that coworkers add, change or delete from other computers
 can stay invisible until you reload, so Bases views and note lists go stale. This checks
 the drive on a timer and tells Obsidian to re-read only what changed, so every view updates
@@ -17,11 +27,11 @@ by itself. It never writes to the drive, and it copes with drives that drop out 
 let it into some folders. Built for a finance team sharing one vault on a mapped drive;
 being submitted to the community store.
 
-**Trynalist** — now in the community store. Import your Dynalist OPML or JSON and keep
+**[Trynalist](https://github.com/grub-basket/Trynalist)** — now in the community store. Import your Dynalist OPML or JSON and keep
 working the way you did, same keyboard chords and four views over the same outline, except
 every line is a real Markdown file in your vault.
 
-**Sync Sentinel** — a safety net for syncing. When two devices edit the same note offline,
+**[Sync Sentinel](https://github.com/grub-basket/Sync-Sentinel)** — a safety net for syncing. When two devices edit the same note offline,
 it merges the edits where it can, instead of leaving you a conflict file to sort out. It keeps a version
 history of every save, recovers notes that a sync glitch wiped blank, and splits files too
 big for Obsidian Sync into pieces it will carry.
