@@ -120,6 +120,14 @@ Obsidian's editor, with eight desks, twelve carriages, six typewriter sound sets
 background sounds such as fire, rain and a train. There's a night mode lit by a lamp, and a
 focus mode that hides the scenery. It never changes how a note is saved. *Desktop only, via BRAT.*
 
+**[Scroll Buttons](https://github.com/grub-basket/scroll-buttons)**: buttons in every note for
+top, page up, page down and bottom, plus commands that step back and forward through the
+places your cursor jumped from. Scrolling is instant, which suits e-ink screens, where smooth
+scrolling leaves ghosting. A button scrolls its own pane and leaves your cursor where it was.
+It's a rewrite of the Page Scroll plugin by [triski](https://github.com/chenshutian9610), and
+it copies your Page Scroll settings the first time it runs. *Via BRAT. Turn off Page Scroll,
+or you'll see two sets of buttons.*
+
 **[Tab Focus History](https://github.com/grub-basket/tab-focus-history)**: when you close
 a tab, Obsidian jumps to the tab on the right. This sends you back to the one you were on
 before it instead, falling back to the tab on the left. It works for tabs opened by any
@@ -156,6 +164,9 @@ importer in Bases Toolbox, though the
 [hosted version](https://grub-basket.github.io/CSV-to-Obsidian-Properties-for-Bases/) still
 works.
 
+**[Page Scroll fork](https://github.com/grub-basket/obsidian-scroll-buttons)**: my patched
+copy of Page Scroll. It gets no more updates. Use Scroll Buttons.
+
 ## Contributions to other people's projects
 
 Everything in this section belongs to someone else: plugins I keep a patched fork of, and
@@ -165,13 +176,6 @@ fixes sent back to the original projects.
 
 I offer some of these fixes back to the original projects. Others ship only as a fork, because
 the original has gone quiet.
-
-**[Scroll Buttons](https://github.com/grub-basket/obsidian-scroll-buttons)**: buttons and
-commands for top, page up, page down and bottom, originally built for e-ink devices where
-normal scrolling leaves ghosting. Adopted from [triski](https://github.com/chenshutian9610),
-with per-button toggles, smart hiding so they stay out of other plugins' way, and pop-out
-window support added. *Via BRAT. It shares the store version's plugin ID, so disable
-Page Scroll first.*
 
 **[Creases](https://github.com/grub-basket/obsidian-creases)**: Liam Cain's fold-management
 plugin, with a batch of longstanding bugs fixed: "always fold" silently breaking on
@@ -194,7 +198,7 @@ settings cleanup, with integration tests for the changes.
 **[BRAT](https://github.com/grub-basket/obsidian42-brat)**: TfTHacker's beta-plugin
 installer, which all the beta plugins and forks on this page install through. My fixes go upstream as pull requests
 against its `beta` branch, among them a path-traversal guard on install and a settings
-tab that registers in time for the Options button. *8 merged, 2 waiting.*
+tab that registers in time for the Options button. *21 merged.*
 
 ### Fixes sent upstream
 
@@ -232,21 +236,23 @@ and tools behind his ports of the old Pangea games:
 README](https://github.com/jorio/jorio), which is what this page is modelled on.
 *3 merged into GitFourchette, 9 waiting.*
 
-**[rgdevment](https://github.com/rgdevment)'s apps** for Windows and macOS. In
-[LinkUnbound](https://github.com/rgdevment/LinkUnbound), the browser picker: one rule can
+**[rgment](https://github.com/rgment-dev)'s apps** for Windows and macOS. In
+[TaBear](https://github.com/rgment-dev/Tabear) (formerly LinkUnbound), the browser picker: one rule can
 send every document of a type to one browser (with .avif, PDF and WebP opening as
 documents), it recognises Windows 11's newer default-app setting, each browser profile
 can be hidden on its own, and a document also offers the apps Windows recommends for it.
-In [CoPanda](https://github.com/rgdevment/CopyPaste) (formerly CopyPaste), the clipboard
-manager: the history folder can move somewhere you choose, and back. In
-[Tisty](https://github.com/rgdevment/Tisty), notes shared with your AI agent: a file
-pasted on a task's page is attached, as it already was on a document's. *9 merged.*
+In [CoPanda](https://github.com/rgment-dev/CoPanda) (formerly CopyPaste), the clipboard
+manager: the history folder can move somewhere you choose, and back, and you can
+set how long each kind of item or app is kept. In
+[Tisty](https://github.com/rgment-dev/Tisty), notes shared with your AI agent: a file
+pasted on a task's page is attached, as it already was on a document's. *13 merged.*
 
 **[Sill](https://github.com/Saffsanity/sill)**: any Mac window, live on an iPhone or
-iPad. Shift+Return and Shift+Tab now reach the Mac from an iPad keyboard. Waiting: Left
-Option working as Command, new windows going first in the bar, the stream following a
-window the app opens, an app drawer that opens ready to search, and a new app icon.
-*1 merged, 5 waiting.*
+iPad. Shift+Return and Shift+Tab now reach the Mac from an iPad keyboard, and the app drawer
+opens ready to search. Waiting: Left Option working as Command, new windows going first in
+the bar, the stream following a window the app opens, a button that brings up the modifier
+keys, using the device as a trackpad with no picture, and locking the Mac when the last
+device leaves. *2 merged, 6 waiting.*
 
 **[LightTouchMac](https://github.com/samhenrigold/LightTouchMac)**: runs classic iPhone,
 iPod touch and iPad apps (iOS 1 to 7) on a Mac. I fixed a crash when a firmware download
@@ -265,7 +271,7 @@ maintainer folded most of the encryption fixes into their own rewrite of that co
 Windows. My fix stops its Everything integration from overwriting the clipboard. *Waiting.*
 
 **[espanso](https://github.com/espanso/espanso)**: the open-source text expander. My change
-makes the Windows tray icon readable when the taskbar is light. *Waiting.*
+makes the Windows tray icon readable when the taskbar is light. *Merged.*
 
 #### Browser extensions
 
