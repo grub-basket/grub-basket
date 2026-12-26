@@ -15,11 +15,11 @@ can stay invisible until you reload, so Bases views and note lists go stale. Thi
 the drive on a timer and tells Obsidian to re-read only what changed, so every view updates
 by itself. It never writes to the drive, and it copes with drives that drop out or won't
 let it into some folders. Built for a finance team sharing one vault on a mapped drive;
-being submitted to the community store.
+now in the [community store](https://community.obsidian.md/plugins/shared-drive-refresh).
 
 **Trynalist** — now in the community store. Import your Dynalist OPML or JSON and keep
 working the way you did, same keyboard chords and four views over the same outline, except
-every line is a real Markdown file in your vault.
+every line is a real Markdown file in your vault. [Trynalist store page](https://community.obsidian.md/plugins/trynalist)
 
 **Sync Sentinel** — a safety net for syncing. When two devices edit the same note offline,
 it merges the edits where it can, instead of leaving you a conflict file to sort out. It keeps a version
@@ -30,29 +30,35 @@ big for Obsidian Sync into pieces it will carry.
 
 ### In the community store
 
-Install these from Obsidian itself — **Settings → Community plugins → Browse**.
+Install these from Obsidian itself — **Settings → Community plugins → Browse** — or from the
+store page linked under each one. They're all on
+[my community store page](https://community.obsidian.md/users/grub-basket).
 
 **[Stashpad](https://github.com/grub-basket/SP)** — a capture-first, chat-style notes
 workspace. Type at the bottom, press Enter, and your notes stack newest-first and nest
 under each other, so an outline builds itself while you're just jotting. No filename to
 invent, no folder to pick before you can write anything. *Based 
 on the former Stashpad (Notes) desktop app.*
+[Stashpad store page](https://community.obsidian.md/plugins/stashpad)
 
 **[Bases Toolbox](https://github.com/grub-basket/Bases-Toolbox)** — quality-of-life tools
 for Bases and properties. Find & replace a property value across the vault, bulk-edit
 every file a base view is currently showing (set, backfill only-if-missing, append or
 remove list items, delete outright), and import a CSV straight into notes. Every run is
 logged in a history tab and can be reverted file by file.
+[Bases Toolbox store page](https://community.obsidian.md/plugins/bases-toolbox)
 
 **[GridSense](https://github.com/grub-basket/GridSense)** — an Excel-grade grid over your
 frontmatter, for when you'd rather edit data than open notes one at a time. Rows are
 notes, columns are properties, keys behave the way spreadsheet keys should, and every
 write goes through Obsidian's own frontmatter API so note bodies are never touched.
+[GridSense store page](https://community.obsidian.md/plugins/gridsense)
 
 **[Starter Packs](https://github.com/grub-basket/starter-packs)** — share a curated set of
 plugins and themes as a link or a short paste-anywhere code, the way Bluesky starter packs
 work. Annotate each pick with your own note; on the other end everything installs
 *disabled* until the recipient reviews the pack.
+[Starter Packs store page](https://community.obsidian.md/plugins/starter-packs)
 
 **[Trynalist](https://github.com/grub-basket/Trynalist)** — a Dynalist-style outliner
 where every line of the outline is a real Markdown note. Structure lives in frontmatter,
@@ -60,17 +66,29 @@ the file body is the line plus its note, and there are four views over the same 
 outline, flat, article, and a read-only mind map. Mirrors window a subtree from another
 document, and imports come from Dynalist OPML, Dynalist JSON, indented text, or straight
 from your Dynalist account — so nothing is locked inside the plugin on the way in or out.
+[Trynalist store page](https://community.obsidian.md/plugins/trynalist)
 
 **[Highlight Migrator](https://github.com/grub-basket/Highlight-Migrator)** — moves old
 `<mark>` HTML highlights, like the ones the Highlightr plugin writes, over to Obsidian's
 native highlight colours. It scans the vault, suggests a native colour for each one it
 finds, backs up every note it's about to change, and can undo the whole run.
+[Highlight Migrator store page](https://community.obsidian.md/plugins/highlight-migrator)
 
 **[Slide and Reveal](https://github.com/grub-basket/SnR)** — flashcard-style study of
 labeled images: anatomy plates, diagrams, maps, sheet music. Drop covers on the labels and
 scroll inside the image to uncover them a group at a time, instead of duplicating a slide
 per label the way you'd have to in PowerPoint. There's also a quiz mode that pulls cropped
 fragments from a whole folder and asks you to identify them out of context.
+[Slide and Reveal store page](https://community.obsidian.md/plugins/slide-and-reveal)
+
+**[Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh)** — shows
+the notes coworkers add, change or delete on a shared network drive without restarting
+Obsidian. It lists the vault's folders on a timer (the whole vault, only recently active
+folders, or folders you pick), compares them with what Obsidian already knows, and asks
+Obsidian to re-read only the differences. Nothing is dropped unless the drive is reachable
+and the file is confirmed gone, and it never writes to the drive. Pairs with Stashpad, which
+then never mistakes a coworker's edit for yours. Desktop only.
+[Shared Drive Refresh store page](https://community.obsidian.md/plugins/shared-drive-refresh)
 
 ### Beta — BRAT only, for now
 
@@ -82,15 +100,6 @@ repo link.
 same note and flip between them with a tab strip above the editor. Rewrite a paragraph
 three ways, branch an outline, or keep a safe copy before you gut something. Each draft
 is an ordinary Markdown note. *Beta software — via BRAT for now, expect rough edges.*
-
-**[Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh)** — shows
-the notes coworkers add, change or delete on a shared network drive without restarting
-Obsidian. It lists the vault's folders on a timer (the whole vault, only recently active
-folders, or folders you pick), compares them with what Obsidian already knows, and asks
-Obsidian to re-read only the differences. Nothing is dropped unless the drive is reachable
-and the file is confirmed gone, and it never writes to the drive. Pairs with Stashpad, which
-then never mistakes a coworker's edit for yours. Desktop only; heading for the community
-store, via BRAT until then.
 
 **[Tab Focus History](https://github.com/grub-basket/tab-focus-history)** — when you close
 a tab, Obsidian jumps to the tab on the right. This sends you back to the one you were on
