@@ -3,6 +3,8 @@
 I have Claude Code use LLM models Opus and Fable to build plugins for [Obsidian](https://obsidian.md), mostly for capturing things fast
 and for editing a lot of notes at once.
 
+**[See them all at grub-basket.pages.dev](https://grub-basket.pages.dev/)**, with a page for each one.
+
 ## Repos
 
 **Obsidian plugins:** [Stashpad](https://github.com/grub-basket/SP) · [Bases Toolbox](https://github.com/grub-basket/Bases-Toolbox) · [GridSense](https://github.com/grub-basket/GridSense) · [Trynalist](https://github.com/grub-basket/Trynalist) · [Starter Packs](https://github.com/grub-basket/starter-packs) · [Highlight Migrator](https://github.com/grub-basket/Highlight-Migrator) · [Slide and Reveal](https://github.com/grub-basket/SnR) · [Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh) · [Sync Sentinel](https://github.com/grub-basket/Sync-Sentinel) · [Draft Tabs](https://github.com/grub-basket/Draft-Tabs) · [Tab Focus History](https://github.com/grub-basket/tab-focus-history) · [Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter) · [Scroll Buttons](https://github.com/grub-basket/scroll-buttons)
