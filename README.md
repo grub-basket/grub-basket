@@ -293,7 +293,7 @@ checker for Telegram. I added the missing Play Store link to its README. *Merged
 
 ## From a Christmas Reddit thread
 
-A one-off that came out of an Obsidian thread on Reddit at Christmas.
+A one-off that came out of an Obsidian thread on Reddit around Christmas.
 
 **[Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter)**: a typewriter desk around
 Obsidian's editor, with eight desks, twelve carriages, six typewriter sound sets and
