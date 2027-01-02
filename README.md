@@ -7,7 +7,7 @@ and for editing a lot of notes at once.
 
 ## Repos
 
-**Obsidian plugins:** [Stashpad](https://github.com/grub-basket/SP) · [Bases Toolbox](https://github.com/grub-basket/Bases-Toolbox) · [GridSense](https://github.com/grub-basket/GridSense) · [Trynalist](https://github.com/grub-basket/Trynalist) · [Starter Packs](https://github.com/grub-basket/starter-packs) · [Highlight Migrator](https://github.com/grub-basket/Highlight-Migrator) · [Slide and Reveal](https://github.com/grub-basket/SnR) · [Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh) · [Sync Sentinel](https://github.com/grub-basket/Sync-Sentinel) · [Draft Tabs](https://github.com/grub-basket/Draft-Tabs) · [Tab Focus History](https://github.com/grub-basket/tab-focus-history) · [Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter) · [Scroll Buttons](https://github.com/grub-basket/scroll-buttons)
+**Obsidian plugins:** [Stashpad](https://github.com/grub-basket/SP) · [Bases Toolbox](https://github.com/grub-basket/Bases-Toolbox) · [GridSense](https://github.com/grub-basket/GridSense) · [Trynalist](https://github.com/grub-basket/Trynalist) · [Starter Packs](https://github.com/grub-basket/starter-packs) · [Highlight Migrator](https://github.com/grub-basket/Highlight-Migrator) · [Slide and Reveal](https://github.com/grub-basket/SnR) · [Shared Drive Refresh](https://github.com/grub-basket/Shared-Drive-Refresh) · [Sync Sentinel](https://github.com/grub-basket/Sync-Sentinel) · [Draft Tabs](https://github.com/grub-basket/Draft-Tabs) · [Tab Focus History](https://github.com/grub-basket/tab-focus-history) · [Scroll Buttons](https://github.com/grub-basket/scroll-buttons) · [Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter)
 
 **Forks of Obsidian plugins:** [Folder Bridge Local](https://github.com/grub-basket/Folder-Bridge-Local) · [Creases](https://github.com/grub-basket/obsidian-creases) · [Edit History](https://github.com/grub-basket/obsidian-edit-history) · [Zotero Integration](https://github.com/grub-basket/obsidian-zotero-integration) · [BRAT](https://github.com/grub-basket/obsidian42-brat)
 
@@ -17,16 +17,8 @@ and for editing a lot of notes at once.
 
 ## Newest projects
 
-<a href="https://github.com/grub-basket/fireside-typewriter"><img width="215" alt="Fireside Typewriter" src="https://img.shields.io/badge/Fireside%20Typewriter-Cozy%20typing%20desk-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/hey-spam-sweep"><img width="215" alt="Spam Sweep" src="https://img.shields.io/badge/Spam%20Sweep-Sort%20HEY%20spam%20in%20groups-4c6ef5?style=for-the-badge"></a>
 <a href="https://github.com/grub-basket/Shared-Drive-Refresh"><img width="215" alt="Shared Drive Refresh" src="https://img.shields.io/badge/Shared%20Drive%20Refresh-Network%20vaults-4c6ef5?style=for-the-badge"></a>
-
-**[Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter)** puts a typewriter desk around
-Obsidian's own editor. Your note sits on a sheet of paper over a moving carriage, with a
-fireplace or a rainy window behind it, key sounds as you type, and a bell near the end of
-each line. You're still typing in Obsidian, so your links, hotkeys and other plugins belong
-to the editor as usual. The look and sound are ported from
-[Inkrail](https://github.com/Aaryanverma/inkrail), Aaryan Verma's open-source typewriter app.
 
 **[Spam Sweep for HEY](https://github.com/grub-basket/hey-spam-sweep)** sorts a [HEY](https://www.hey.com)
 Spam folder in bulk. HEY makes you go one email at a time. This groups the folder by sender,
@@ -117,11 +109,6 @@ repo link.
 same note and flip between them with a tab strip above the editor. Rewrite a paragraph
 three ways, branch an outline, or keep a safe copy before you gut something. Each draft
 is an ordinary Markdown note. *Beta software, via BRAT for now. Expect rough edges.*
-
-**[Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter)**: a typewriter desk around
-Obsidian's editor, with eight desks, twelve carriages, six typewriter sound sets and
-background sounds such as fire, rain and a train. There's a night mode lit by a lamp, and a
-focus mode that hides the scenery. It never changes how a note is saved. *Desktop only, via BRAT.*
 
 **[Scroll Buttons](https://github.com/grub-basket/scroll-buttons)**: buttons in every note for
 top, page up, page down and bottom, plus commands that step back and forward through the
@@ -303,6 +290,16 @@ command that deletes all of a user's data. *15 waiting.*
 
 **[update-checker](https://github.com/lkd70/update-checker)**: a Play Store update
 checker for Telegram. I added the missing Play Store link to its README. *Merged.*
+
+## From a Christmas Reddit thread
+
+A one-off that came out of an Obsidian thread on Reddit at Christmas.
+
+**[Fireside Typewriter](https://github.com/grub-basket/fireside-typewriter)**: a typewriter desk around
+Obsidian's editor, with eight desks, twelve carriages, six typewriter sound sets and
+background sounds such as fire, rain and a train. It never changes how a note is saved.
+The look and sound are ported from [Inkrail](https://github.com/Aaryanverma/inkrail),
+Aaryan Verma's open-source typewriter app. *Desktop only, via BRAT.*
 
 ---
 
