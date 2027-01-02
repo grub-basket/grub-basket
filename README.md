@@ -86,8 +86,9 @@ from your Dynalist account. Nothing is locked inside the plugin on the way in or
 
 **[Highlight Migrator](https://github.com/grub-basket/Highlight-Migrator)**: moves old
 `<mark>` HTML highlights, like the ones the Highlightr plugin writes, over to Obsidian's
-native highlight colours. It scans the vault, suggests a native colour for each one it
-finds, backs up every note it's about to change, and can undo the whole run.
+native highlight colours. It scans the vault, fills in the native colour for the ones it
+recognises and lets you choose the rest, backs up every note it's about to change, and
+can undo the whole run.
 [Highlight Migrator store page](https://community.obsidian.md/plugins/highlight-migrator)
 
 **[Slide and Reveal](https://github.com/grub-basket/SnR)**: flashcard-style study of
